@@ -859,7 +859,7 @@ function DailyView({ date, events, cals, T, onEventClick, onEventLongPress, onEv
                                 buf("b", ev.ls * SH, ev.startSlot - ev.ls, "🚶"),
                                 React.createElement("div", { key: ev.id, ...pressProps(ev), style: {
                                         display: ev._bufOnly ? "none" : "block", cursor: "pointer", position: "absolute", top, height, boxSizing: "border-box", ...pos,
-                                        background: `linear-gradient(${color}30,${color}30), rgba(255,255,255,0.8)`, borderLeft: `3px solid ${color}`,
+                                        background: `linear-gradient(to right, ${color}30, ${color}1c), linear-gradient(to right, rgba(255,255,255,0.88), rgba(255,255,255,0.4))`, borderLeft: `3px solid ${color}`,
                                         borderRadius: "0 8px 8px 0", padding: "1px 5px", opacity: op, zIndex: 3, overflow: "hidden", ...dragSt,
                                     } },
                                     React.createElement("div", { style: { fontSize: compact ? 11 : 14, fontWeight: 600, color: "#333", fontFamily: "'Caveat',cursive", lineHeight: compact ? 1 : 1.15 } }, ev.title),
